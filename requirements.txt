@@ -1,0 +1,4 @@
+anthropic>=0.37.0
+fastapi
+uvicorn
+python-multipart
